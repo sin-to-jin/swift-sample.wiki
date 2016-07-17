@@ -1,0 +1,24 @@
+## grammer
+
+### 2つ目以降の引数には引数名を指定する
+Swiftの場合、自然な英文になるようにするために2つ目以降の引数が必要であるらしい。`fizzbuzz 1 and max value 100.`というように読みとわかりやすいという風に
+
+``` swift
+func fizzBuzz(minValue:Int, andMaxValue:Int) -> () {
+    for n in minValue...andMaxValue {
+        let word: String = {
+            if n % 15 == 0 {
+                return "FizzBuzz"
+            } else if n % 3 == 0 {
+                return "Fizz"
+            } else if n % 5 == 0 {
+                return "Buzz"
+            } else {
+                return "\(n)"
+            }
+        }()
+        print(word)
+    }
+}
+fizzBuzz(1, andMaxValue: 100)
+```
