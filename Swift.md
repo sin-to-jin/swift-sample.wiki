@@ -4,8 +4,8 @@
 Swiftの場合、自然な英文になるようにするために2つ目以降の引数が必要であるらしい。`fizzbuzz 1 and max value 100.`というように読みとわかりやすいという風に
 
 ``` swift
-func fizzBuzz(minValue:Int, andMaxValue:Int) -> () {
-    for n in minValue...andMaxValue {
+func fizzBuzz(minValue:Int, andMaxValue maxValue:Int) -> () {
+    for n in minValue...maxValue {
         let word: String = {
             if n % 15 == 0 {
                 return "FizzBuzz"
