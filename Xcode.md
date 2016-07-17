@@ -1,4 +1,4 @@
-# default
+# defaultファイル
 
 ## AppDelegate.swift
 アプリ起動時に、「最初」に呼ばれるファイル
