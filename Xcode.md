@@ -20,3 +20,19 @@ GUI画面作成ファイル
 
 ## Hoge.app
 リリース用ファイル
+
+# Auto Layout
+
+## Align
+* Leading Edges: 左に揃える
+* Trailing Edges: 右に揃える
+2つ適用すると先に適用したものを適用した上で次に適用したものを適用する
+* Top Edges: 上に揃える
+* Bottom Edges: 下に揃える
+* Horizontal Centers: 左右中央に揃える
+* Vertical Centers: 天地中央に揃える
+* Baselines: ベース・ラインに揃える
+
+### スーパービューに対して
+* Horizontally in Container: 左右中央に揃える
+* Vertically in Container: 天地中央に揃える
