@@ -37,5 +37,5 @@ GUI画面作成ファイル
 * Horizontally in Container: 左右中央に揃える
 * Vertically in Container: 天地中央に揃える
 
-# 自動的に適用
+### 自動的に適用
 Add Missing Constraints: ルールをいい感じに追加してくれる
