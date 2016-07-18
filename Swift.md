@@ -61,3 +61,9 @@ extensionというものがあり、これは、クラスに定義した機能�
  * presentViewController: モーダルビュー
  * animated
  * completion: モーダルビューの表示完了時に処理を入れる場合はこっちにクロージャで入れ込む。これは例えば簡単なものを
+
+## Closure
+``` swift
+{() -> Void in print("hoge")}
+{(fuga:Int) -> Int in return fuga*fuga}
+```
