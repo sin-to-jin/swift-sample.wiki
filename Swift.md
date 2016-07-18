@@ -51,3 +51,7 @@ extensionというものがあり、これは、クラスに定義した機能�
  * activityItems: 文字列や画像を配列で設定
  * applicationActivities: 追加でサポートしたWebサービスに投稿する時に使える、自分のサービスに使えるか要調査
 * 参考記事:http://qiita.com/nashirox/items/56894599013d712faa0a
+* `presentViewController(presentViewControlle,animated,completion)`でモーダルビューを操作できる
+ * presentViewController: モーダルビュー
+ * animated
+ * completion: モーダルビューの表示完了時に処理を入れる場合はこっちにクロージャで入れ込む。これは例えば簡単なものを
