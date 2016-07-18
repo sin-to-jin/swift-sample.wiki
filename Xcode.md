@@ -70,3 +70,13 @@ Touch Drag Outside|別のところをドラッグ
 Touch Up Inside|離れた
 Touch Up Outside|外から離れた
 Value Changed|値が変化
+
+## 画像について
+Image Viewを使って画像を設定する
+
+### Mode
+name|detail
+|:--:|:--:|
+Scale To Fill|no update
+Aspect Fit|収まるように拡大・縮小
+Aspect Fill|収まるかは関係なく拡大・縮小
