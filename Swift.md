@@ -28,7 +28,17 @@ fizzBuzz(1, andMaxValue: 100)
 
 ``` swift
 var hoge:String? = nil
+var fuga:Int? = nil
 ```
+
+### Optional type
+`?`, `!`
+
+ぬるぽにしなければよい。例えば、取得時に`!`をわざわざ書くのが面倒なので
+
+`var piyo:Int! = 999`
+
+こう書けば、次から使う時に変数に`!`を付ける必要はなくなる
 
 ## 継承
 C系ではあるが、多重継承は不可。オーバライドするときは、`override`予約後をメソッドの前につける。
