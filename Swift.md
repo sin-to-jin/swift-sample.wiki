@@ -47,4 +47,7 @@ C系ではあるが、多重継承は不可。オーバライドするときは�
 extensionというものがあり、これは、クラスに定義した機能を後から追加するもの。これを使えば、Appleの既存Objective-Cのクラスに新しい機能を付与して使うことが可能
 
 ## MessageとかSNSとかでメッセージ飛ばせる時に出るモーダル
-`UIActivityViewController`を生成し、これには画像とか設定可能、表示させるだけ
+* `UIActivityViewController(activityItems,applicationActivities)`を生成し、これには画像とか設定可能、表示させるだけ 
+ * activityItems: 文字列や画像を配列で設定
+ * applicationActivities: 追加でサポートしたWebサービスに投稿する時に使える、自分のサービスに使えるか要調査
+* 参考記事:http://qiita.com/nashirox/items/56894599013d712faa0a
