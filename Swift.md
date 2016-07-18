@@ -22,3 +22,6 @@ func fizzBuzz(minValue:Int, andMaxValue maxValue:Int) -> () {
 }
 fizzBuzz(1, andMaxValue: 100)
 ```
+
+## 継承
+C系ではあるが、多重継承は不可。
