@@ -1,2 +1,2 @@
-## `this class is not key value coding-compliant for the key`
+### `this class is not key value coding-compliant for the key`
 StoryBoardとViewのコネクトにバグがある。OutletやActionにコネクトされるオブジェクトが複数になっていたりなど
