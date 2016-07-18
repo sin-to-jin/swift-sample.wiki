@@ -23,5 +23,12 @@ func fizzBuzz(minValue:Int, andMaxValue maxValue:Int) -> () {
 fizzBuzz(1, andMaxValue: 100)
 ```
 
+### nilで初期化する場合
+型の明示化が必須
+
+``` swift
+var hoge:String? = nil
+```
+
 ## 継承
 C系ではあるが、多重継承は不可。オーバライドするときは、`override`予約後をメソッドの前につける。
