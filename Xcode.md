@@ -41,5 +41,25 @@ GUI画面作成ファイル
 Add Missing Constraints: ルールをいい感じに追加してくれる
 
 # Connect
-* Outlet: StoryBoardのUIをプロパティとしてコネクト。コンセント
-* Action: StoryBoardのUIをメソッドとしてコネクト。動作
+種類|詳細
+:--:|:--:|
+Outlet|StoryBoardのUIをプロパティとしてコネクト。コンセント
+Action|StoryBoardのUIをメソッドとしてコネクト。動作
+
+## Event
+種類|詳細
+:--:|:--:|
+Did End On Exit|テキストの編集終了時
+Editing Changed|テキストの編集された
+Editing Did Begin|テキストの編集はじまった
+Editing Did End|テキストの編集から離れた
+Touch Cancel|タッチをやめた
+Touch Down|タッチした
+Touch Down Repeat|2回以上タッチした
+Touch Drag Enter|ドラッグしてタッチ
+Touch Drag Exit|ドラッグして離れた
+Touch Drag Inside|ドラッグした
+Touch Drag Outside|別のところをドラッグ
+Touch Up Inside|離れた
+Touch Up Outside|外から離れた
+Value Changed|値が変化
