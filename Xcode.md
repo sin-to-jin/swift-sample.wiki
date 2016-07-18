@@ -39,3 +39,7 @@ GUI画面作成ファイル
 
 ### 自動的に適用
 Add Missing Constraints: ルールをいい感じに追加してくれる
+
+# Connect
+* Outlet: StoryBoardのUIをプロパティとしてコネクト。コンセント
+* Action: StoryBoardのUIをメソッドとしてコネクト。動作
