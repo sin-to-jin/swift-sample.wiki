@@ -86,6 +86,7 @@ class Cat extends Animal implements Pet,Zoo {
 ``` swift
 Protocol Pet {func walked()}
 Protocol Zoo {optional func training()}
+extension Zoo {func training(){print("good")}}
 class Animal {func eat(){print("food")}}
 class Cat:Animal,Pet,Zoo{func walked() {print("happy")}}
 ```
