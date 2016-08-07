@@ -67,3 +67,6 @@ extensionというものがあり、これは、クラスに定義した機能�
 {() -> Void in print("hoge")}
 {(fuga:Int) -> Int in return fuga*fuga}
 ```
+
+## Protocol
+雑に言えばinterfaceのようなもの
