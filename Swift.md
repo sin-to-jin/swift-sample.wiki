@@ -87,5 +87,5 @@ class Cat extends Animal implements Pet,Zoo {
 Protocol Pet {func walked()}
 Protocol Zoo {optional func training()}
 class Animal {func eat(){print("food")}}
-class Cat:Animal,Pet{func walked() {print("happy")}}
+class Cat:Animal,Pet,Zoo{func walked() {print("happy")}}
 ```
