@@ -69,21 +69,23 @@ extensionというものがあり、これは、クラスに定義した機能�
 ```
 
 ## Protocol
-雑に言えばinterfaceのようなもの。違いは以下の通り。実装しなくてもいいメソッドには`optional`を付与。Javaで言えば継承と実装がわかりやすく予約後の後につけるが、Swiftの場合はそういう決まりではなく、単純に継承、プロトコルという順番で宣言しておく
+雑に言えばinterfaceのようなもの。違いは以下の通り。実装しなくてもいいメソッドには`optional`を付与。Javaで言えば継承と実装がわかりやすく予約後の後につけるが、Swiftの場合はそういう決まりではなく、単純に継承、プロトコルという順番で宣言しておく。多重継承はできないが、多重実装は可能。
 
 *Java*
 ``` java
 interface Pet {void walked();}
+interface Zoo {void training();}
 class Animal {void eat(){System.out.println("food")};}
-class Cat extends Animal implements Pet {@Override void walked() {System.out.println("happy");}}
+class Cat extends Animal implements Pet,Zoo {
+ @Override void walked() {System.out.println("happy");}
+ @Override void training() {System.out.println("good");}
+}
 ```
 
 *Swift*
 ``` swift
-Protocol Pet {
- func walked()
- optional func bait()
-}
+Protocol Pet {func walked()}
+Protocol Zoo {optional func training()}
 class Animal {func eat(){print("food")}}
 class Cat:Animal,Pet{func walked() {print("happy")}}
 ```
