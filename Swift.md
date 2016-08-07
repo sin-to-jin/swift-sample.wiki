@@ -96,6 +96,12 @@ class Cat:Animal,Pet,Zoo{func walked() {print("happy")}}
 ## Enum
 
 ``` swift
-enum Season:Int {case Spring,case Summer,case Autumn,case Winter}
+enum Season:Int {
+ case Spring,case Summer,case Autumn,case Winter
+ class func toString() -> String {
+  return "Spring Summer Autumn Winter"
+ }
+}
 let summer = Season.Summer.rawValue
+let season = Season.toString()
 ```
