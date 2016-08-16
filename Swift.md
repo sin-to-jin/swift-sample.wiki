@@ -3,6 +3,17 @@
 ### 2つ目以降の引数には引数名を指定する
 Swiftの場合、自然な英文になるようにするために2つ目以降の引数が必要であるらしい。`fizzbuzz 1 and max value 100.`というように読みとわかりやすいという風に
 
+``` scala
+def fizzBuzz(i:Int)=(i%3,i%5)match{
+ case(0,0)=>"FizzBuzz"
+ case(0,_)=>"Fizz"
+ case(_,0)=>"Buzz"
+ case _=>i
+}
+(minValue to maxValue).map(fizzBuzz).foreach(println)
+```
+例えばScalaではこのようにかくが，Swiftだと以下のようにかく
+
 ``` swift
 func fizzBuzz(minValue:Int, andMaxValue maxValue:Int) -> () {
     for n in minValue...maxValue {
